@@ -8,3 +8,4 @@
 - R$ 13,59 milhões em vendas, 99.441 pedidos, ticket médio de R$ 136,68
 - 6,77% dos pedidos entregues chegaram atrasados
 - Metade dos clientes de AL espera mais de 22 dias; em SP, 7
+ 
